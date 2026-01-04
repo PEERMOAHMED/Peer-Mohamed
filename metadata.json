@@ -1,0 +1,5 @@
+{
+  "name": "CryptoPulse AI - Sentiment Prediction Dashboard",
+  "description": "A sophisticated cryptocurrency price prediction system powered by social media sentiment analysis and Gemini AI. Analyzes trends from Twitter, Reddit, and News to forecast short-term market movements.",
+  "requestFramePermissions": []
+}
